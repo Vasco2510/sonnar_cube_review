@@ -1,0 +1,1 @@
+Necesito que realices un plan para abordar el proyecto actual. Las indicaciones del profesor se encuentran en /lab8/gt_files/. Luego, revisa la carpeta AGENTS para obtener contexto sobre la forma de trabajo. El plan debe ser colocado dentro de la carpeta AGENTS.
