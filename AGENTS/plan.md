@@ -129,3 +129,12 @@ lab_sonnar/
 - Sin credenciales hardcodeadas en logica de negocio (usar variables de entorno o config)
 - Sin codigo duplicado entre adaptadores
 - Cada modulo con responsabilidad unica (SRP)
+
+## Regla de Comunicacion (Explicacion por Entrega)
+Antes de cada checkpoint, el agente debe explicar la logica implementada siguiendo este patron:
+
+> "Para lograr **[proposito/objetivo]**, primero se implemento **[modulo A]**, el cual expone **[interfaz/metodo]**.
+> Este es consumido por **[modulo B]**, que a su vez llama a **[modulo C]** para **[razon]**.
+> El punto de entrada es **[archivo]**, y el resultado final es **[output observable]**."
+
+Esto aplica a cada capa: dominio, aplicacion, infraestructura y tests.
